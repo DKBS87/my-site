@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en" data-theme="dark"><head><!--remix-island-start--><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>DK Business Solutions Website - Bolt.new</title><meta name="description" content="Starter project for Node.js, a JavaScript runtime built on Chrome&#x27;s V8 JavaScript engine."/><meta property="og:type" content="object"/><meta property="og:site_name" content="bolt.new"/><meta property="og:title" content="DK Business Solutions Website - Bolt.new"/><meta property="og:description" content="Starter project for Node.js, a JavaScript runtime built on Chrome&#x27;s V8 JavaScript engine."/><meta property="og:image" content="https://social-img.staticblitz.com/bolt-projects/sb1-k3rigxr5"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="DK Business Solutions Website - Bolt.new"/><meta name="twitter:description" content="Starter project for Node.js, a JavaScript runtime built on Chrome&#x27;s V8 JavaScript engine."/><meta name="twitter:image" content="https://social-img.staticblitz.com/bolt-projects/sb1-k3rigxr5"/><meta name="twitter:site" content="@StackBlitz"/><meta name="bolt-version" content="d6b9e79"/><link rel="stylesheet" href="/assets/root-Bc7gKkRV.css"/><link rel="stylesheet" href="/assets/LightRaysCloud-DqVcXTCJ.css"/><link rel="stylesheet" href="/assets/LightRays-apN2LHcc.css"/><link rel="icon" href="/static/favicon.svg" type="image/svg+xml"/><link rel="icon" href="/static/favicon-48x48.png" type="image/png" sizes="48x48"/><link rel="icon" href="/static/favicon-96x96.png" type="image/png" sizes="96x96"/><link rel="icon" href="/static/favicon-192x192.png" type="image/png" sizes="192x192"/><link rel="apple-touch-icon" href="/static/apple-touch-icon.png" sizes="180x180"/><link rel="stylesheet" href="/assets/ReactToastify-Bh76j7cs.css"/><link rel="stylesheet" href="/assets/tailwind-compat-Bwh-BmjE.css"/><link rel="stylesheet" href="/assets/index-D9my7o4Y.css"/><link rel="stylesheet" href="/assets/xterm-LZoznX6r.css"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="preload" href="/static/fonts/inter-display-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" href="/static/fonts/inter-display-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"/><link rel="stylesheet" href="/static/fonts/fonts.css"/><link rel="stylesheet" href="/assets/SupabaseLogo-BH3yPH2w.css"/><link rel="stylesheet" href="/assets/Chat-CX6IgRL_.css"/><script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=YPHSaYJSNGNOxnai9MG0XcMccPmVVXp5RPEMTiK_Vom_YqRZdtwrb_vUhNSX3zz-eBO7HRtYyAAlUrhwJBmccw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9ib2x0Lm5ldy9-L3NiMS1rM3JpZ3hyNQ"/><script>(function createWorkaroundGlobal() {
+  window["__name"] = () => {
+  };
+})();</script><script>(function blockDOMMutations() {
+  const observer2 = new MutationObserver((mutations2) => {
+    observer2.disconnect();
+    mutations2.reverse().forEach((mutation) => {
+      if (mutation.type === "childList") {
+        mutation.addedNodes.forEach((node2) => {
+          if ([document.head, document.body, document.documentElement].includes(node2.parentNode)) {
+            return;
+          }
+          if (node2.parentNode) {
+            node2.parentNode.removeChild(node2);
+          }
+        });
+        mutation.removedNodes.forEach((node2) => {
+          if (mutation.previousSibling) {
+            mutation.target.insertBefore(node2, mutation.previousSibling.nextSibling);
+          } else if (mutation.target) {
+            mutation.target.appendChild(node2);
+          }
+        });
+      }
+      if (mutation.type === "attributes") {
+        const { target, attributeName, oldValue } = mutation;
+        if (attributeName) {
+          if (oldValue === null) {
+            target.removeAttribute(attributeName);
+          } else {
+            target.setAttribute(attributeName, oldValue);
+          }
+        }
+      }
+      if (mutation.type === "characterData") {
+        mutation.target.data = mutation.oldValue ?? "";
+      }
+    });
+    observe();
+  });
+  function observe() {
+    observer2.observe(document, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      attributeOldValue: true,
+      characterData: true,
+      characterDataOldValue: true
+    });
+  }
+  __name(observe, "observe");
+  window.addEventListener("DOMContentLoaded", observe);
+  window.__allowDOMMutations = () => {
+    observer2.disconnect();
+    window.__loadingPrompt = document.querySelector("textarea")?.value;
+  };
+})();</script><script>(function themeCode(storageKey, defaultTheme) {
+  if (window.location.pathname !== "/figma") {
+    setBoltTheme();
+  }
+  function setBoltTheme() {
+    const htmlElement = document.querySelector("html");
+    const localTheme = localStorage.getItem(storageKey);
+    const metaElement = document.querySelector("meta[name=bolt-theme]");
+    let theme3 = metaElement?.content ?? localTheme ?? defaultTheme;
+    htmlElement.setAttribute("data-theme-option", theme3);
+    if (theme3 === "system") {
+      const prefersDark2 = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      theme3 = prefersDark2 ? "dark" : "light";
+    }
+    htmlElement.setAttribute("data-theme", theme3);
+  }
+  __name(setBoltTheme, "setBoltTheme");
+})("bolt_theme", "dark");</script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-58KJM59B');</script><!--remix-island-end--></head><body class="bg-bolt-elements-background-depth-1"><div id="root" class="w-full h-full"><div class="flex flex-col h-full w-full"><header class="flex shrink-0 select-none selection-accent items-center pl-5 pr-4 border-b h-[var(--header-height)] z-21 fixed w-full backdrop-blur-[17px] border-bolt-elements-borderColor"><div class="flex grow-1 basis-60 items-center gap-2 text-bolt-elements-textPrimary"><div class="z-logo"><a href="/" class="text-2xl font-semibold text-accent flex items-center"><span class="i-bolt:logos-bolt-new?mask w-[70.5px] inline-block"></span></a></div></div><div class="flex grow-1 basis-60 justify-end items-center gap-3"></div></header></div><script>((STORAGE_KEY2, restoreKey) => {
+    if (!window.history.state || !window.history.state.key) {
+      let key2 = Math.random().toString(32).slice(2);
+      window.history.replaceState({
+        key: key2
+      }, "");
+    }
+    try {
+      let positions = JSON.parse(sessionStorage.getItem(STORAGE_KEY2) || "{}");
+      let storedY = positions[restoreKey || window.history.state.key];
+      if (typeof storedY === "number") {
+        window.scrollTo(0, storedY);
+      }
+    } catch (error6) {
+      console.error(error6);
+      sessionStorage.removeItem(STORAGE_KEY2);
+    }
+  })("positions", null)</script><link rel="modulepreload" href="/assets/manifest-d54f667e.js"/><link rel="modulepreload" href="/assets/entry.client-P9L1QyTG.js"/><link rel="modulepreload" href="/assets/jsx-runtime-DV-y3HGW.js"/><link rel="modulepreload" href="/assets/index-BsJeslRo.js"/><link rel="modulepreload" href="/assets/sentry.client-B7wbX3a1.js"/><link rel="modulepreload" href="/assets/performance-C9QsOcNE.js"/><link rel="modulepreload" href="/assets/trace-BwNwoyq4.js"/><link rel="modulepreload" href="/assets/node-DL8d84Sw.js"/><link rel="modulepreload" href="/assets/breadcrumbs-BVXOK7CS.js"/><link rel="modulepreload" href="/assets/index-DtdSvb9T.js"/><link rel="modulepreload" href="/assets/components-w5H9P5CC.js"/><link rel="modulepreload" href="/assets/index-Du0Apir1.js"/><link rel="modulepreload" href="/assets/queryClient-Db9QnFfx.js"/><link rel="modulepreload" href="/assets/QueryClientProvider-pkvFOO42.js"/><link rel="modulepreload" href="/assets/react-toastify.esm-CQnxGw1S.js"/><link rel="modulepreload" href="/assets/server.browser-Cc1-n0-R.js"/><link rel="modulepreload" href="/assets/client-only-D2M87gLh.js"/><link rel="modulepreload" href="/assets/analytics-Br4WrAqy.js"/><link rel="modulepreload" href="/assets/index-DTumWBT8.js"/><link rel="modulepreload" href="/assets/Button-FOJlnktF.js"/><link rel="modulepreload" href="/assets/stripIndent-DMnAxhZ_.js"/><link rel="modulepreload" href="/assets/ErrorBoundary-BHUJEtc-.js"/><link rel="modulepreload" href="/assets/theme-oQvs4Xd9.js"/><link rel="modulepreload" href="/assets/Alert-CGRNjwqV.js"/><link rel="modulepreload" href="/assets/login-CNjpQ1lG.js"/><link rel="modulepreload" href="/assets/query-CTDw1X17.js"/><link rel="modulepreload" href="/assets/mutation-Bv_Nsq2U.js"/><link rel="modulepreload" href="/assets/constants-Y8O3fnTt.js"/><link rel="modulepreload" href="/assets/invariant-BgUZxwdr.js"/><link rel="modulepreload" href="/assets/tslib.es6-BoHFV--F.js"/><link rel="modulepreload" href="/assets/classNames-DByM_AAd.js"/><link rel="modulepreload" href="/assets/IconButton-BQBvCcb6.js"/><link rel="modulepreload" href="/assets/Header-BmehYufj.js"/><link rel="modulepreload" href="/assets/Logo-GZ-vkwZF.js"/><link rel="modulepreload" href="/assets/chat-DSL0jlDL.js"/><link rel="modulepreload" href="/assets/settings-XOl_fML7.js"/><link rel="modulepreload" href="/assets/Link-Djp6mL9r.js"/><link rel="modulepreload" href="/assets/index-ApWhwSvA.js"/><link rel="modulepreload" href="/assets/index-Bf9jxjfl.js"/><link rel="modulepreload" href="/assets/description-DAzqtdlG.js"/><link rel="modulepreload" href="/assets/token-hqjYK2U-.js"/><link rel="modulepreload" href="/assets/LightRays.client-lN-UZnAi.js"/><link rel="modulepreload" href="/assets/LightRaysCore-IHWAQ211.js"/><link rel="modulepreload" href="/assets/LightRays.module-BfbX1ykX.js"/><link rel="modulepreload" href="/assets/LegacyIconButton-BffG1Abp.js"/><link rel="modulepreload" href="/assets/LightRaysCloud.client-BfaRNOGS.js"/><link rel="modulepreload" href="/assets/LoadingDots-D1nvNo-r.js"/><link rel="modulepreload" href="/assets/root-B7SGNoh4.js"/><link rel="modulepreload" href="/assets/Input-CFN2RlsD.js"/><link rel="modulepreload" href="/assets/AccountDisplay-CBKGKznU.js"/><link rel="modulepreload" href="/assets/Switch-CcCjF2S3.js"/><link rel="modulepreload" href="/assets/tokens-stats-B2te0Aej.js"/><link rel="modulepreload" href="/assets/withSpinner-DxC9r471.js"/><link rel="modulepreload" href="/assets/format-CRGMU0QD.js"/><link rel="modulepreload" href="/assets/SupabaseLogo-BJXJubMG.js"/><link rel="modulepreload" href="/assets/Table-B-bR-Xw-.js"/><link rel="modulepreload" href="/assets/index-ClVQGNSV.js"/><link rel="modulepreload" href="/assets/Pagination-X3R3_Jpk.js"/><link rel="modulepreload" href="/assets/LegacyDialog-BgqczcXR.js"/><link rel="modulepreload" href="/assets/helpers-Dd_qLL8z.js"/><link rel="modulepreload" href="/assets/menu-BWjCe_wT.js"/><link rel="modulepreload" href="/assets/applicationManager-C5GFkzqj.js"/><link rel="modulepreload" href="/assets/connect._provider-B2BGH7qg.js"/><link rel="modulepreload" href="/assets/Dropdown-CqmkfgFA.js"/><link rel="modulepreload" href="/assets/util-Drhg7IHc.js"/><link rel="modulepreload" href="/assets/teamTemplates-De9Iqd-6.js"/><link rel="modulepreload" href="/assets/useMutation-D_3g79i_.js"/><link rel="modulepreload" href="/assets/overlay-C50v-ViO.js"/><link rel="modulepreload" href="/assets/IndexLayout-D2TebUbn.js"/><link rel="modulepreload" href="/assets/download-NZg--ONb.js"/><link rel="modulepreload" href="/assets/api-C2Ys6PsZ.js"/><link rel="modulepreload" href="/assets/index-CPVXRRU6.js"/><link rel="modulepreload" href="/assets/Accordion-CDwbHIEL.js"/><link rel="modulepreload" href="/assets/github-BvI1WWbj.js"/><link rel="modulepreload" href="/assets/useProjectVisibility-mISQ-G6N.js"/><link rel="modulepreload" href="/assets/sheetNavigation-CaMqt7k_.js"/><link rel="modulepreload" href="/assets/version-history-PbHUfpPo.js"/><link rel="modulepreload" href="/assets/stripe-BPb928Id.js"/><link rel="modulepreload" href="/assets/prepare-body-Bhn-k8YJ.js"/><link rel="modulepreload" href="/assets/client-github-DWzQK4BS.js"/><link rel="modulepreload" href="/assets/ai-CYLvTkyH.js"/><link rel="modulepreload" href="/assets/importStore-JZePsCNN.js"/><link rel="modulepreload" href="/assets/index-DoSVajF6.js"/><link rel="modulepreload" href="/assets/openWithStackblitzAuth-CFIX3H0x.js"/><link rel="modulepreload" href="/assets/bolt-connect-DXL2A8iy.js"/><link rel="modulepreload" href="/assets/_chat-C3CZIUdZ.js"/><link rel="modulepreload" href="/assets/Chat.client-DZM8cufu.js"/><link rel="modulepreload" href="/assets/meta-BYrLiP-q.js"/><link rel="modulepreload" href="/assets/ConnectToFigmaDialog-BlU_Z3vZ.js"/><link rel="modulepreload" href="/assets/useTokenRefresh-DOON1kH1.js"/><link rel="modulepreload" href="/assets/DiscordSupportModal-Bbfkzsee.js"/><link rel="modulepreload" href="/assets/Sheet-Cq_I9Vbx.js"/><link rel="modulepreload" href="/assets/Pricing.client-aUnKCev2.js"/><link rel="modulepreload" href="/assets/date-binning-DC8kFnx8.js"/><link rel="modulepreload" href="/assets/isYesterday-Dl6cPdA6.js"/><link rel="modulepreload" href="/assets/AccountSelector.client-CMmeKehq.js"/><link rel="modulepreload" href="/assets/client-error--kn0fO7B.js"/><link rel="modulepreload" href="/assets/formatDistanceToNow-BsEwmpGJ.js"/><link rel="modulepreload" href="/assets/current-user-rails-client-Di_TXZw8.js"/><link rel="modulepreload" href="/assets/_chat.~._slug-504kbb6E.js"/><script>window.__remixContext = {"basename":"/","future":{"v3_fetcherPersist":true,"v3_relativeSplatPath":true,"v3_throwAbortReason":true,"v3_singleFetch":false,"v3_lazyRouteDiscovery":false,"unstable_optimizeDeps":false},"isSpaMode":false,"state":{"loaderData":{"root":{"growthbookPayload":{"status":200,"features":{"team-creation-value-props":{"defaultValue":false,"rules":[{"id":"fr_19g61nmkgzmanv","coverage":1,"hashAttribute":"id","seed":"d500a5a6-408b-4770-bb3a-6f966bc77e93","hashVersion":2,"variations":[false,true],"weights":[0.5,0.5],"key":"team-creation-value-props","phase":"0","meta":[{"key":"0"},{"key":"1"}]}]}},"experiments":[],"dateUpdated":"2026-01-19T17:50:16.612Z"},"user":{"avatar":"https://stackblitz.com/avatars/D/283.svg","bio":null,"canPurchaseDomain":false,"canSubscribe":true,"churnkeyAuthKey":null,"createdAt":"2026-01-28T05:22:51.260Z","email":"dimitri@dkbs.com.au","expirableBoltTokenPurchases":[],"externalAccount":null,"externalAccounts":[],"featureFlags":{"experimentalNode":false,"previewTunneling":false,"hackathon":false,"boltGithubApp":false,"debugger":false,"providerBedrock":true,"customWebSearch":false,"browserTools":false,"figmaFrameImport":false,"teamTemplates":false,"importURL":false},"githubAppInstallation":null,"kind":"USER","location":null,"membership":null,"membershipLevel":0,"name":null,"nextMembershipLevel":0,"onboardingSurveyResponse":{"status":"finished","surveyVersion":null},"roles":[],"site":null,"ssoRestricted":false,"stripeCustomerId":null,"teamsPlan":false,"tokenAllocations":[],"totalBoltTokenPurchases":1000000,"username":"DKBS","wcAPIMembership":null,"wcAPIStripeAccount":null,"id":"8922989","organizations":[],"organizationInvites":[],"activeOrganizationId":null,"surveys":{"onboarding":"finished"}},"token":"xrVQQcZN7vK3oImtB_JW0UUt47PMRGtBa6LlwOppB3g","swk":"ta1kDK49qdEDEfd8KYxI37mW0GPkLKn1","gbk":"sdk-ye5YC6vB6I5SoRX"},"routes/_chat.~.$slug":{"user":{"avatar":"https://stackblitz.com/avatars/D/283.svg","bio":null,"canPurchaseDomain":false,"canSubscribe":true,"churnkeyAuthKey":null,"createdAt":"2026-01-28T05:22:51.260Z","email":"dimitri@dkbs.com.au","expirableBoltTokenPurchases":[],"externalAccount":null,"externalAccounts":[],"featureFlags":{"experimentalNode":false,"previewTunneling":false,"hackathon":false,"boltGithubApp":false,"debugger":false,"providerBedrock":true,"customWebSearch":false,"browserTools":false,"figmaFrameImport":false,"teamTemplates":false,"importURL":false},"githubAppInstallation":null,"kind":"USER","location":null,"membership":null,"membershipLevel":0,"name":null,"nextMembershipLevel":0,"onboardingSurveyResponse":{"status":"finished","surveyVersion":null},"roles":[],"site":null,"ssoRestricted":false,"stripeCustomerId":null,"teamsPlan":false,"tokenAllocations":[],"totalBoltTokenPurchases":1000000,"username":"DKBS","wcAPIMembership":null,"wcAPIStripeAccount":null,"id":"8922989","organizations":[],"organizationInvites":[],"activeOrganizationId":null,"surveys":{"onboarding":"finished"},"settings":{"featurePreviews":{"reasoning":false}}},"slug":"sb1-k3rigxr5","projectId":"63075083","projectInfo":{"description":"Starter project for Node.js, a JavaScript runtime built on Chrome's V8 JavaScript engine.","id":"63075083","slug":"sb1-k3rigxr5","title":"DK Business Solutions Website"},"tokenStats":{"billingPeriod":null,"maxPerDay":300000,"maxPerMonth":1000000,"regularTokens":{"available":1000000,"used":300000},"regularTokenBreakdown":[{"expiresOn":1769903999999,"available":1000000,"used":300000,"type":"active-month"}],"rewardTokens":{"used":0,"available":0},"rewardTokenBreakdown":[],"nextTier":{"level":1,"limits":{"perDay":10000000,"perMonth":10000000},"type":"pro"},"overflow":{"available":1000000,"used":616},"purchased":{"available":1000000,"used":616},"totalThisMonth":300000,"totalToday":300000,"referralTokens":{"free":{"available":0,"rewardCount":0,"used":0},"paid":{"available":0,"rewardCount":0,"used":0}},"specialTokens":{"available":0,"used":0}}},"routes/_chat":null},"actionData":null,"errors":null}};</script><script type="module" async="">import "/assets/manifest-d54f667e.js";
+import * as route0 from "/assets/root-B7SGNoh4.js";
+import * as route1 from "/assets/_chat-C3CZIUdZ.js";
+import * as route2 from "/assets/_chat.~._slug-504kbb6E.js";
+
+window.__remixRouteModules = {"root":route0,"routes/_chat":route1,"routes/_chat.~.$slug":route2};
+
+import("/assets/entry.client-P9L1QyTG.js");</script></div></body></html>
